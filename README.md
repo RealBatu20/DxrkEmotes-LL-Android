@@ -61,7 +61,7 @@ If an emote previews but doesn't play in the world, check **Mod Options → Stat
 
 ## Showcase
 
-![DxrkEmotes playing an emote in a cherry grove](docs/showcase/cherry-grove.jpg)
+![DxrkEmotes playing an emote in a cherry grove](https://raw.githubusercontent.com/RealBatu20/DxrkEmotes-LL-Android/v1.0.5/cherry-grove.jpg)
 
 ## Open source and license
 
