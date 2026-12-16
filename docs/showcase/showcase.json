@@ -1,0 +1,12 @@
+{
+  "items": [
+    {
+      "kind": "image",
+      "src": "cherry-grove.jpg",
+      "title": "In-world emote playback",
+      "description": "DxrkEmotes in third person in a cherry grove.",
+      "width": 2048,
+      "height": 899
+    }
+  ]
+}
