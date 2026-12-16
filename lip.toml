@@ -1,0 +1,17 @@
+format = 4
+id = "github.com/RealBatu20/DxrkEmotes-LL-Android"
+version = "1.0.5"
+
+[info]
+name = "DxrkEmotes"
+description = "Play supported Emotecraft animations on your own Minecraft Bedrock player with LeviLauncher Android. No resource pack needed."
+tags = ["visual", "utility"]
+logo = "https://raw.githubusercontent.com/RealBatu20/DxrkEmotes-LL-Android/v1.0.5/icon.png"
+
+[[variants.""]]
+side = "client"
+platform = "android-arm64"
+
+[[variants."".assets]]
+type = "mcmod"
+urls = ["https://{{id}}/releases/download/v{{version}}/DxrkEmotes_1.0.5.mcmod"]
